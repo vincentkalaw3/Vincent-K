@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vincent Tan Kalaw — Full-stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/vince.css">
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+<div class="grain"></div>
+
+<nav>
+  <span class="nav-logo" onclick="scrollToSection('home')">Home</span>
+  <ul class="nav-links">
+    <li><a onclick="scrollToSection('about')">About</a></li>
+    <li><a onclick="scrollToSection('work')">Work</a></li>
+    <li><a onclick="scrollToSection('contact')">Contact</a></li>
+  </ul>
+</nav>
+
+
+
+<!-- HOME -->
+<section class="section" id="home">
+  <div class="home-content">
+    <h1 class="home-name">Vincent Tan Kalaw</h1>
+    <p class="home-role">Full-stack Developer</p>
+    <p class="home-desc">Engineering elegant, performant, and powerful web applications.</p>
+  </div>
+  <div class="socials">
+    <a href="https://www.linkedin.com/in/vincent-kalaw-aaa51b407/" aria-label="LinkedIn" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+    </a>
+    <a href="https://github.com/vincentkalaw3" aria-label="GitHub" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.604-3.369-1.34-3.369-1.34-.454-1.154-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844a9.59 9.59 0 012.504.337c1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+    </a>
+    <a href="https://web.facebook.com/vincentkalawT/" aria-label="Facebook" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+    </a>
+    <a href="https://x.com/Mrcircleh3ad" aria-label="Twitter" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="about-top-row">
+    <div class="about-left">
+      <h1 class="about-heading">Hey there<span class="accent">!</span></h1>
+      <p class="about-bio">My name is Vincent Kalaw. I'm from the Quezon, Metro Manila area and I'm interested in helping engineer the future of software and web applications.</p>
+    </div>
+    <div class="about-photo">
+      <img src="your-photo.jpg" alt="Vincent Kalaw"
+        onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22rgba(255,255,255,0.18)%22 d=%22M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z%22/%3E%3C/svg%3E';" />
+    </div>
+  </div>
+
+  <div class="about-divider"></div>
+  <h2 class="about-tech-title">Technical Specs<span class="accent">.</span></h2>
+
+  <!-- MARQUEE: sits at block level, uses left:-120px to escape section padding -->
+  <div class="marquee-root" id="marquee-root">
+    <div class="marquee-inner" id="marquee-inner">
+      <div class="tech-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"/><span>JavaScript</span></div>
+      <div class="tech-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"/><span>HTML</span></div>
+      <div class="tech-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"/><span>CSS</span></div>
+      <div class="tech-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"/><span>PHP</span></div>
+      <div class="tech-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"/><span>MySQL</span></div>
+      <div class="tech-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg"/><span>SQL</span></div>
+      <div class="tech-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"/><span>Git</span></div>
+      <div class="tech-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg"/><span>Azure</span></div>
+      <div class="tech-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"/><span>VS Code</span></div>
+    </div>
+  </div>
+
+  <p class="about-desc">I've spent years cutting my teeth in full-stack web development going through highly recommended online courses and building an array of personal projects some of which you'll see on this site.</p>
+
+  <h2 class="about-history-title">Brief History</h2>
+  <p class="about-desc">I am a graduating Information Technology student with a focus on web development and software solutions. I am a self-motivated learner who continuously builds technical skills through hands-on practice. While completing my studies, I independently support my education, demonstrating strong responsibility, discipline, and time management.</p>
+</section>
+
+<!-- WORK -->
+<section class="section" id="work">
+  <h1 class="work-heading">Work<span class="accent">.</span></h1>
+  <div class="work-grid">
+    <div class="work-card"><div class="work-card__title">Intellib Library website</div><div class="work-card__desc">A website I made for our school library.</div><div class="work-card__tags"><span class="work-card__tag">JavaScript</span><span class="work-card__tag">HTML</span><span class="work-card__tag">CSS</span></div></div>
+    <div class="work-card"><div class="work-card__title">Project Two</div><div class="work-card__desc">A brief description of what this project does and what problem it solves.</div><div class="work-card__tags"><span class="work-card__tag">PHP</span><span class="work-card__tag">MySQL</span></div></div>
+    <div class="work-card"><div class="work-card__title">Project Three</div><div class="work-card__desc">A brief description of what this project does and what problem it solves.</div><div class="work-card__tags"><span class="work-card__tag">Azure</span><span class="work-card__tag">SQL</span></div></div>
+    <div class="work-card"><div class="work-card__title">Project Four</div><div class="work-card__desc">A brief description of what this project does and what problem it solves.</div><div class="work-card__tags"><span class="work-card__tag">JavaScript</span><span class="work-card__tag">PHP</span></div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <h1 class="contact-heading">Let's talk<span class="accent">.</span></h1>
+  <p class="contact-sub">I'm always open to new opportunities, collaborations, or just a good conversation about tech. Feel free to reach out.</p>
+  <div class="contact-links">
+    <a href="mailto:your@email.com" class="contact-link">
+      <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6" style="fill:none;stroke:currentColor;stroke-width:2"/></svg>
+      vincentkalaw800803@email.com
+    </a>
+    <a href="https://www.linkedin.com/in/vincent-kalaw-aaa51b407/" class="contact-link" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn
+    </a>
+    <a href="https://github.com/vincentkalaw3" class="contact-link" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.604-3.369-1.34-3.369-1.34-.454-1.154-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844a9.59 9.59 0 012.504.337c1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>GitHub
+    </a>
+  </div>
+</section>
+
+<script>
+/* ── Background ── */
+const canvas = document.getElementById('bg-canvas');
+const ctx = canvas.getContext('2d');
+function drawBg() {
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const g = ctx.createRadialGradient(canvas.width*.6,canvas.height*.4,0,canvas.width*.5,canvas.height*.5,canvas.width*.9);
+  g.addColorStop(0,'#2e2e2e'); g.addColorStop(0.6,'#111'); g.addColorStop(1,'#0a0a0a');
+  ctx.fillStyle = g; ctx.fillRect(0,0,canvas.width,canvas.height);
+  for(let i=0;i<canvas.height;i+=4){ctx.fillStyle=`rgba(255,255,255,${Math.random()*.012})`;ctx.fillRect(0,i,canvas.width,2);}
+}
+drawBg();
+window.addEventListener('resize', drawBg);
+
+/* ── Marquee ── */
+(function() {
+  var inner = document.getElementById('marquee-inner');
+  var root  = document.getElementById('marquee-root');
+  if (!inner || !root) return;
+
+  // Clone all pills and append for seamless loop
+  var origPills = Array.from(inner.children);
+  origPills.forEach(function(p){ inner.appendChild(p.cloneNode(true)); });
+
+  var pos = 0;
+  var paused = false;
+  var half = 0;
+
+  root.addEventListener('mouseenter', function(){ paused = true; });
+  root.addEventListener('mouseleave', function(){ paused = false; });
+
+  function getHalf() {
+    // total width of ONE set of pills (half of duplicated inner)
+    return inner.scrollWidth / 2;
+  }
+
+  function tick() {
+    if (!paused) {
+      half = getHalf();
+      pos -= 0.8;
+      if (pos <= -half) pos = 0;
+      inner.style.transform = 'translateX(' + pos + 'px)';
+    }
+    requestAnimationFrame(tick);
+  }
+  tick();
+})();
+
+
+</script>
+</body>
+</html>
